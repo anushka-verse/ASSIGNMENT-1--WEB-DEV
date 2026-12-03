@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TastyBite Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+    <header id="home">
+        <h1>Tasty<span>Bite</span> Restaurant</h1>
+        <p>Fresh Food, Great Taste, <span>Happy Moments!</span></p>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#categories">Categories</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+    
+        <section id="about" class="section">
+            <h2>About Us</h2>
+
+            <p>
+                Welcome to TastyBite Restaurant! We serve delicious,
+                fresh and healthy food prepared with love.
+                Our goal is to provide the best dining experience.
+            </p>
+
+            <p>
+                From crispy pizzas to tasty burgers, we have
+                something for everyone.
+                <br>
+                Visit us and enjoy our <span>amazing food!</span>
+            </p>
+        </section>
+
+    
+        <section id="categories" class="section">
+            <h2>Food Categories</h2>
+
+            <ul>
+                <li>Pizza</li>
+                <li>Burgers</li>
+                <li>Indian Food</li>
+                <li>Chinese Food</li>
+                <li>Desserts</li>
+                <li>Beverages</li>
+            </ul>
+
+            <h2>Top 5 Popular Items</h2>
+
+            <ol>
+                <li>Margherita Pizza</li>
+                <li>Cheese Burger</li>
+                <li>Paneer Tikka</li>
+                <li>White Sauce Pasta</li>
+                <li>Chocolate Brownie</li>
+            </ol>
+        </section>
+
+    
+        <section id="menu" class="section">
+            <h2>Our Food Menu</h2>
+
+            <table>
+                <tr>
+                    <th>Food Item</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Availability</th>
+                </tr>
+
+                <tr>
+                    <td>Margherita Pizza</td>
+                    <td>Pizza</td>
+                    <td>₹199</td>
+                    <td>Available</td>
+                </tr>
+
+                <tr>
+                    <td>Cheese Burger</td>
+                    <td>Burger</td>
+                    <td>₹149</td>
+                    <td>Available</td>
+                </tr>
+
+                <tr>
+                    <td>Paneer Tikka</td>
+                    <td>Indian</td>
+                    <td>₹249</td>
+                    <td>Available</td>
+                </tr>
+
+                <tr>
+                    <td>White Sauce Pasta</td>
+                    <td>Italian</td>
+                    <td>₹179</td>
+                    <td>Available</td>
+                </tr>
+
+                <tr>
+                    <td>Chocolate Brownie</td>
+                    <td>Dessert</td>
+                    <td>₹99</td>
+                    <td>Available</td>
+                </tr>
+
+                <tr>
+                    <td>Cold Coffee</td>
+                    <td>Beverage</td>
+                    <td>₹89</td>
+                    <td>Available</td>
+                </tr>
+            </table>
+        </section>
+
+    
+        <section id="offer" class="section offer">
+            <h2>Today's Special Offer!</h2>
+
+            <p>
+                <span>BUY 1 GET 1 FREE!</span>
+            </p>
+
+            <p>
+                Order any selected pizza and get another pizza
+                absolutely FREE!
+            </p>
+        </section>
+
+    
+        <section id="gallery" class="section">
+            <h2>Our Delicious Food Gallery</h2>
+
+            <div class="food-gallery">
+                <img
+                    src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80"
+                    alt="Freshly prepared pizza"
+                >
+
+                <img
+                    src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80"
+                    alt="Delicious cheese burger"
+                >
+            </div>
+
+            <h3>Enjoy Restaurant Music</h3>
+
+            <audio controls>
+                <source
+                    src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+                    type="audio/mpeg"
+                >
+                Your browser does not support audio.
+            </audio>
+        </section>
+
+    
+        <section id="order" class="section">
+            <h2>Order Now</h2>
+
+            <form>
+
+                <h3>Customer Information</h3>
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone"
+                       placeholder="Enter phone number" required>
+
+                <h3>Food Selection</h3>
+
+                <label for="food">Select Food Item:</label>
+
+                <select id="food" required>
+                    <option value="">Choose food</option>
+                    <option>Margherita Pizza</option>
+                    <option>Cheese Burger</option>
+                    <option>Paneer Tikka</option>
+                    <option>White Sauce Pasta</option>
+                    <option>Chocolate Brownie</option>
+                    <option>Cold Coffee</option>
+                </select>
+
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity"
+                       min="1" max="20" value="1" required>
+
+                <h3>Select Size</h3>
+
+                <label>
+                    <input type="radio" name="size" value="small" required>
+                    Small
+                </label>
+
+                <label>
+                    <input type="radio" name="size" value="medium">
+                    Medium
+                </label>
+
+                <label>
+                    <input type="radio" name="size" value="large">
+                    Large
+                </label>
+
+                <h3>Extra Toppings</h3>
+
+                <label>
+                    <input type="checkbox" name="toppings" value="cheese">
+                    Extra Cheese
+                </label>
+
+                <label>
+                    <input type="checkbox" name="toppings" value="mushroom">
+                    Mushroom
+                </label>
+
+                <label>
+                    <input type="checkbox" name="toppings" value="olives">
+                    Olives
+                </label>
+
+                <label>
+                    <input type="checkbox" name="toppings" value="jalapeno">
+                    Jalapeno
+                </label>
+
+                <h3>Delivery Address</h3>
+
+                <label for="address">Your Address:</label>
+
+                <textarea id="address" rows="4"
+                          placeholder="Enter your complete address"
+                          required></textarea>
+
+                <button type="submit">Order Now</button>
+                <button type="reset" class="reset-btn">Reset</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    
+    <footer id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Address: Gurugram, Haryana, India</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Email: tastybite@example.com</p>
+
+               
+    </footer>
+
+</body>
+</html>
+
